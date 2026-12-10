@@ -1,4 +1,4 @@
-# Power BI / Microsoft Fabric Workspace Governance Assessment
+# Power BI / Microsoft Fabric Workspace Governance Assessment Demo
 
 Tenant-wide governance assessment across all Power BI / Fabric workspaces. Builds a
 complete inventory of content, semantic models, data sources, gateway dependencies,
