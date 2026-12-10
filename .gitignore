@@ -1,0 +1,46 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Office lock files
+~$*
+
+# --- Scan outputs & tenant data (never commit) ---
+results/
+governance_assessment.xlsx
+*.xlsx
+*.csv
+*.zip
+scanResult*.json
+project_map.csv
+
+# Local env / secrets
+.env
+*.secret

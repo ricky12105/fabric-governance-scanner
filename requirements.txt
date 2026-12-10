@@ -1,0 +1,8 @@
+# Runtime dependencies (pinned for reproducible, supply-chain-reviewable builds).
+# For a fully hashed lockfile: pip-compile --generate-hashes requirements.txt
+requests==2.33.0
+msal==1.31.0
+openpyxl==3.1.5
+
+# Optional: managed-identity / workload-identity auth (--auth managed-identity)
+# azure-identity==1.19.0
